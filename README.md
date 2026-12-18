@@ -156,6 +156,15 @@ The application uses TextBlob polarity scores to classify comments.
 - Emotion detection.
 - Real-time sentiment monitoring.
 
+## Application Screenshots
+
+### Sentiment Analysis Dashboard
+
+<img width="1887" height="907" alt="Dashboard1" src="https://github.com/user-attachments/assets/54cd13f5-597e-4c63-b01f-ed54e9170ffd" />
+<img width="1882" height="902" alt="Dashboard2" src="https://github.com/user-attachments/assets/cb903f9a-4b59-4ee1-a68a-05c8610bfb6c" />
+<img width="1887" height="902" alt="Dashboard3" src="https://github.com/user-attachments/assets/8accef58-a153-4744-8b8f-3d8d3beab2ba" />
+
+
 ## Author
 
 **Gayatri Deore**
