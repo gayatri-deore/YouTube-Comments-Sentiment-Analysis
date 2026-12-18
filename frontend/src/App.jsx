@@ -98,20 +98,19 @@ function App() {
     setLoading(true);
     setError("");
     setAnalysis(null);
-
-    try {
-      const response = await fetch(
-        "http://127.0.0.1:8000/analyze",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            video_url: videoUrl.trim(),
-          }),
-        }
-      );
+try {
+  const response = await fetch(
+    "https://youtube-comments-sentiment-analysis-hrri.onrender.com/analyze",
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        video_url: videoUrl.trim(),
+      }),
+    }
+  );
 
       const data = await response.json();
 
