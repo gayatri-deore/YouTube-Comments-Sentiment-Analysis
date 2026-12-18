@@ -4,7 +4,6 @@ import re
 import requests
 from collections import Counter
 import re
-
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -15,14 +14,16 @@ load_dotenv()
 
 app = FastAPI(title="YouTube Sentiment Analysis API")
 
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
-    allow_credentials=True,
+    allow_origins=[
+        "https://you-tube-comments-sentiment-analysi.vercel.app"
+    ],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 API_KEY = os.getenv("YOUTUBE_API_KEY")
 
 
